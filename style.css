@@ -1,0 +1,284 @@
+* {
+    margin: 0;
+    padding: 0;
+
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+
+}
+
+.section {
+    /* background-color: bisque; */
+}
+
+.common-btn {
+    padding: 10px 20px;
+    background-color: orangered;
+    color: #fff;
+    cursor: pointer;
+    border-radius: 10px;
+    border: none;
+
+}
+
+/* bannar section */
+.bannar-img {
+    width: 100%;
+    height: 100%;
+}
+
+/* ALL CATEGORIES section */
+
+.all-CATEGORIES-section {
+
+    border-radius: 20px;
+    max-width: 800px;
+    text-align: center;
+    padding: 20px;
+    background-color: #fff;
+
+}
+
+.all-CATEGORIES-section h1 {
+    margin-top: 50px;
+    margin-bottom: 30px;
+}
+
+.all-CATEGORIES-section p {
+    margin-bottom: 5px;
+    font-size: small;
+    font-weight: normal;
+}
+
+.all-CATEGORIES-section h4 {
+    margin-bottom: 10px;
+    font-size: medium;
+    font-weight: bold;
+}
+
+.all-CATEGORIES-main-section {
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+
+/* Welcome to midnight party section */
+
+
+.Welcome-main-section {
+
+    background-image: url('./images/Vectorrr.png');
+    border-radius: 20px;
+    padding: 30px;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+}
+
+.Welcome-img {
+    width: 100%;
+    height: 100%;
+
+}
+
+.Welcome-text-section {
+    padding-bottom: 100px;
+    padding-top: 100px;
+    color: #fff;
+}
+
+/* Place: New Park Hotel / details section */
+
+.details-main-section {
+    padding: 30px;
+
+}
+
+.details-div {
+    text-align: center;
+    background-image: linear-gradient(to bottom, #ffc8c8, #fcf2f2);
+    padding-bottom: 100px;
+    padding-top: 100px;
+    border-radius: 10px;
+
+}
+
+.details-main-div h4 {
+    margin-top: 5px;
+    margin-bottom: 5px;
+
+    font-size: larger;
+    font-weight: bolder;
+}
+
+.details-main-div button {
+
+    margin-top: 10px;
+    margin-bottom: 5px;
+
+    font-size: larger;
+    font-weight: bolder;
+
+}
+
+.offer-parent-div {
+    align-items: center;
+    background-color: #fff;
+    padding-bottom: 50px;
+    padding-top: 50px;
+    padding-left: 20px;
+    padding-right: 20px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    border-radius: 10px;
+}
+
+.thaird-div {
+    text-align: center;
+}
+
+/* Holidays Sale 50% section */
+.holidays-text-section {
+    text-align: center;
+}
+
+.holidays-parent-div {
+    align-items: center;
+    background-color: #fff;
+    padding-bottom: 50px;
+    padding-top: 50px;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.holidays-img-section {
+
+    margin-top: 400px;
+
+}
+
+.holidays-main-section {
+    padding: 30px;
+    position: relative;
+
+}
+
+.gift-box {
+    position: absolute;
+    left: 100px;
+    bottom: 100px;
+    width: 600px;
+}
+
+.discount {
+    position: absolute;
+    right: 200px;
+    bottom: 400px;
+    width: 200px;
+
+}
+
+.rect {
+    width: 100%;
+}
+
+/* Our Awesome Portfolio section */
+.Portfolio-img {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.Portfolio-img img {
+    height: 100%;
+    width: 100%;
+
+}
+
+.Portfolio-main-div {
+    background-color: #fff;
+    padding-bottom: 50px;
+    padding-top: 50px;
+    padding-left: 20px;
+    padding-right: 20px;
+    border-radius: 10px;
+
+}
+
+.Portfolio-text {
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+/* .input-div {
+
+    display: flex;
+    justify-content: center;
+
+
+} */
+
+.Subscribe-section {
+    padding: 50px;
+
+}
+
+.subscribe {
+    text-align: center;
+    background: rgb(243, 215, 215);
+    border-radius: 10px;
+
+    padding-block: 35px;
+    padding-inline: 17px;
+}
+
+.subscribe-box {
+    width: 600px;
+    height: 60px;
+    background: #fff;
+    border-radius: 50px;
+    display: flex;
+    overflow: hidden;
+    margin: auto;
+    margin-top: 2rem !important;
+}
+
+.subscribe-box input {
+    flex: 1;
+    border: none;
+    outline: none;
+    padding: 0 20px;
+    font-size: 16px;
+    color: #555;
+}
+
+/* .subscribe-box input::placeholder{
+    color: #bbb;
+} */
+
+.subscribe-box button {
+    width: 180px;
+    border: none;
+    background: #ff1a1a;
+    color: #fff;
+    font-size: larger;
+    cursor: pointer;
+    border-radius: 0 50px 50px 0;
+    /* transition: 0.3s; */
+}
+
+.foot {
+    background: #000000;
+    color: white;
+    padding-block: 25px;
+}
+
+.sesh {
+
+    max-width: 1200px;
+    margin: auto;
+
+}
